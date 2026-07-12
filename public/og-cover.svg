@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f7f2e8"/>
+  <path d="M70 84h1060v462H70z" fill="none" stroke="#111" stroke-width="3"/>
+  <text x="92" y="174" font-family="Arial, sans-serif" font-size="68" font-weight="800" fill="#111">AI Agent Product Builder</text>
+  <text x="96" y="250" font-family="Arial, sans-serif" font-size="30" fill="#736f66">Prompt · Context · Harness · Loop</text>
+  <circle cx="1000" cy="190" r="72" fill="#d94b35"/>
+  <path d="M760 430c70-140 210-120 310-210" fill="none" stroke="#1f8ea8" stroke-width="18"/>
+</svg>
