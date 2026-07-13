@@ -2390,19 +2390,19 @@ body {
   function updateExperienceVisuals() {
     if (window.zacharyLaptopStage) window.zacharyLaptopStage.setProgress(introProgress);
 
-    var terminalProgress = phaseProgress(introProgress, 0.78, 1);
+    var terminalProgress = phaseProgress(introProgress, 0.68, 1);
     var visibleCount = Math.floor(terminalProgress * introDivs.length);
     introDivs.forEach(function(div, index) {
       div.classList.toggle('visible', index < visibleCount);
     });
 
-    var terminalHandoff = phaseProgress(introProgress, 0.75, 0.81);
-    var terminalOpacity = terminalHandoff;
-    var stageOpacity = 1 - phaseProgress(introProgress, 0.77, 0.82);
-    var terminalSettle = phaseProgress(introProgress, 0.75, 0.84);
+    var terminalHandoff = phaseProgress(introProgress, 0.688, 0.694);
+    var terminalOpacity = terminalHandoff >= 0.5 ? 1 : 0;
+    var stageOpacity = terminalHandoff >= 0.5 ? 0 : 1;
+    var terminalSettle = phaseProgress(introProgress, 0.694, 0.76);
     var terminalSettleOffset = 1 - terminalSettle;
     macbookWrapperEl.style.opacity = String(terminalOpacity);
-    macbookWrapperEl.style.transform = terminalOpacity ? 'translateY(' + (18 * terminalSettleOffset) + 'px) scale(' + (1.04 - 0.04 * terminalSettle) + ')' : '';
+    macbookWrapperEl.style.transform = terminalOpacity ? 'translateY(' + (20 * terminalSettleOffset) + 'px) scale(' + (0.93 + 0.07 * terminalSettle) + ')' : '';
     macbookWrapperEl.style.clipPath = 'none';
     macbookWrapperEl.style.maskImage = 'none';
     macbookWrapperEl.style.webkitMaskImage = 'none';
@@ -2411,8 +2411,8 @@ body {
     laptopStageEl.style.pointerEvents = introProgress < 0.22 ? 'auto' : 'none';
     if (introProgress > 0.18) stickerStory.classList.remove('visible');
 
-    if (introProgress < 0.75) {
-      heroCtaText.textContent = 'Scroll to Enter · ' + Math.round((introProgress / 0.75) * 100) + '%';
+    if (introProgress < 0.68) {
+      heroCtaText.textContent = 'Scroll to Enter · ' + Math.round((introProgress / 0.68) * 100) + '%';
     } else {
       heroCtaText.textContent = 'Booting Zachary OS · ' + Math.round(terminalProgress * 100) + '%';
     }
