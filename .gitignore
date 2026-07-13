@@ -1,29 +1,13 @@
-# Dependencies
-node_modules/
-
-# Build output
-dist/
-dist/node-types/
-
-# TypeScript build info
-*.tsbuildinfo
-
-# Environment
+node_modules
+dist
 .env
-.env.local
-
-# IDE
-.vscode/
-.idea/
-
-# OS
+.env.*
 .DS_Store
-Thumbs.db
-
-# Logs
-*.log
+.vercel
 npm-debug.log*
-
-# Temp screenshots
-preview-screenshot.png
-preview-current.png
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
