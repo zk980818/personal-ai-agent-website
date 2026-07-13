@@ -1,100 +1,140 @@
-import { ArrowDown, BriefcaseBusiness, MousePointer2, Sparkles, X } from "lucide-react";
+import {
+  ArrowDown,
+  BookOpen,
+  Bot,
+  Brain,
+  Coffee,
+  FileCode2,
+  Network,
+  Plus,
+  Search
+} from "lucide-react";
 import { motion, useReducedMotion } from "motion/react";
-import { useEffect, useState } from "react";
-import { siteProfile } from "../content/site";
+import { useRef, useState } from "react";
+import { easterEggs } from "../content/site";
+
+type Point = { x: number; y: number };
+
+const stackItems = [
+  { label: "GEO", icon: Search, className: "item-geo" },
+  { label: "AdFlow", icon: Network, className: "item-adflow" },
+  { label: "Aha Wiki", icon: BookOpen, className: "item-wiki" },
+  { label: "Codex", icon: FileCode2, className: "item-codex" },
+  { label: "Loop", icon: Bot, className: "item-loop" },
+  { label: "Taste", icon: Brain, className: "item-harness" }
+];
 
 export default function Hero() {
   const reduceMotion = useReducedMotion();
-  const [sceneClosed, setSceneClosed] = useState(false);
-  const [compact, setCompact] = useState(false);
+  const [cup, setCup] = useState<Point>({ x: 0, y: 0 });
+  const [dragging, setDragging] = useState(false);
+  const [pouring, setPouring] = useState(false);
+  const [egg, setEgg] = useState("");
+  const stationRef = useRef<HTMLDivElement>(null);
 
-  useEffect(() => {
-    const seen = localStorage.getItem("hero-scene-seen");
-    if (seen) setCompact(true);
-    localStorage.setItem("hero-scene-seen", "true");
-  }, []);
+  const finishDrag = () => {
+    setDragging(false);
+    const station = stationRef.current?.getBoundingClientRect();
+    const screen = stationRef.current?.closest(".hero-scene")?.getBoundingClientRect();
+    const cupViewport = screen ? { x: screen.left + cup.x, y: screen.top + cup.y } : cup;
+
+    if (
+      station &&
+      cupViewport.x > station.left - 80 &&
+      cupViewport.x < station.right + 80 &&
+      cupViewport.y > station.top - 20 &&
+      cupViewport.y < station.bottom + 120
+    ) {
+      setPouring(true);
+      setEgg(easterEggs[Math.floor(Math.random() * easterEggs.length)]);
+      window.setTimeout(() => setPouring(false), 2300);
+      window.setTimeout(() => {
+        setCup({ x: 0, y: 0 });
+        setEgg("");
+      }, 5200);
+      return;
+    }
+
+    setCup({ x: 0, y: 0 });
+  };
 
   return (
-    <section className="hero" id="top">
-      <div className="hero-copy">
-        <motion.p
-          className="eyebrow"
-          initial={reduceMotion ? false : { opacity: 0, y: 16 }}
-          animate={reduceMotion ? undefined : { opacity: 1, y: 0 }}
-          transition={{ duration: 0.6 }}
-        >
-          {siteProfile.status}
-        </motion.p>
-        <motion.h1
-          initial={reduceMotion ? false : { opacity: 0, y: 28 }}
-          animate={reduceMotion ? undefined : { opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.08 }}
-        >
-          {siteProfile.name}
-          <span>{siteProfile.role}</span>
-        </motion.h1>
-        <motion.p
-          className="hero-lead"
-          initial={reduceMotion ? false : { opacity: 0, y: 28 }}
-          animate={reduceMotion ? undefined : { opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.16 }}
-        >
-          {siteProfile.oneLiner}
-        </motion.p>
-        <motion.div
-          className="hero-actions"
-          initial={reduceMotion ? false : { opacity: 0, y: 22 }}
-          animate={reduceMotion ? undefined : { opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.24 }}
-        >
-          <a className="button primary" href="#projects">
-            查看项目
+    <section className="hero stack-hero" id="top">
+      <motion.div
+        className="stack-device"
+        initial={reduceMotion ? false : { opacity: 0, scale: 0.98, y: 18 }}
+        animate={reduceMotion ? undefined : { opacity: 1, scale: 1, y: 0 }}
+        transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
+      >
+        <div className="device-notch" aria-hidden="true" />
+        <div className="hero-scene stack-canvas premium-showroom" aria-label="Zachary personal AI stack">
+          <div className="stack-copy">
+            <p className="eyebrow">Zachary OS / AI-native studio</p>
+            <h1>
+              Systems
+              <span>with taste.</span>
+            </h1>
+            <p>Personal AI work, edited down to its essentials.</p>
+          </div>
+
+          <div className="stack-person" aria-label="Zachary">
+            <div className="person-head" />
+            <div className="person-body" />
+            <div className="person-leg left" />
+            <div className="person-leg right" />
+            <div className="person-shadow" />
+            <div className="person-label">
+              <span>Zachary</span>
+              <Plus size={16} />
+            </div>
+          </div>
+
+          {stackItems.map(({ label, icon: Icon, className }) => (
+            <div className={`stack-object ${className}`} key={label}>
+              <div className="object-visual">
+                <Icon size={34} strokeWidth={1.8} />
+              </div>
+              <div className="object-label">{label}</div>
+            </div>
+          ))}
+
+          <div ref={stationRef} className={`stack-object water-station os-water item-water ${pouring ? "is-pouring" : ""}`}>
+            <div className="object-visual">
+              <Coffee size={32} />
+            </div>
+            <div className="object-label">AI Water</div>
+          </div>
+
+          <button
+            className={`paper-cup ${dragging ? "is-dragging" : ""}`}
+            type="button"
+            aria-label="拖动水杯到 AI Water 下方接水"
+            style={cup.x || cup.y ? { left: cup.x, top: cup.y, right: "auto", bottom: "auto" } : undefined}
+            onPointerDown={(event) => {
+              setDragging(true);
+              event.currentTarget.setPointerCapture(event.pointerId);
+            }}
+            onPointerMove={(event) => {
+              if (!dragging) return;
+              const screen = event.currentTarget.closest(".hero-scene")?.getBoundingClientRect();
+              setCup({
+                x: event.clientX - (screen?.left ?? 0) - 28,
+                y: event.clientY - (screen?.top ?? 0) - 28
+              });
+            }}
+            onPointerUp={finishDrag}
+          >
+            cup
+          </button>
+
+          <a className="stack-cta magnetic-link" href="#taste">
+            Enter the system
             <ArrowDown size={18} />
           </a>
-          <a className="button secondary" href="#about">
-            了解我
-          </a>
-        </motion.div>
-      </div>
 
-      <div className={`hero-scene ${sceneClosed ? "is-closed" : ""} ${compact ? "is-compact" : ""}`}>
-        <button className="scene-close" aria-label="关闭首屏动画" onClick={() => setSceneClosed(true)}>
-          <X size={16} />
-        </button>
-        <div className="scene-grid" />
-        <motion.div
-          className="water-station"
-          animate={reduceMotion || compact ? undefined : { y: [0, -4, 0] }}
-          transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-        >
-          <Sparkles size={18} />
-          Water
-        </motion.div>
-        <motion.div
-          className="character sidekick"
-          initial={reduceMotion || compact ? false : { x: -120, opacity: 0 }}
-          animate={reduceMotion || compact ? undefined : { x: 0, opacity: 1 }}
-          transition={{ duration: 1.1, delay: 0.25 }}
-        >
-          张小跳
-        </motion.div>
-        <motion.div
-          className="character builder"
-          initial={reduceMotion || compact ? false : { x: 120, opacity: 0 }}
-          animate={reduceMotion || compact ? undefined : { x: 0, opacity: 1 }}
-          transition={{ duration: 1.1, delay: 0.45 }}
-        >
-          我
-        </motion.div>
-        <div className="desk">
-          <BriefcaseBusiness size={20} />
-          <span>Agent Console</span>
+          {egg && <div className="egg-bubble">{egg}</div>}
         </div>
-        <div className="scene-note">
-          <MousePointer2 size={15} />
-          <span>首屏动画占位：后续替换为 1920x1080 WebM / 静态 WebP</span>
-        </div>
-      </div>
+      </motion.div>
     </section>
   );
 }

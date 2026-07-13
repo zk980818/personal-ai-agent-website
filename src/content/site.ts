@@ -1,185 +1,306 @@
 export const siteProfile = {
-  siteName: "AI Agent Product Builder",
-  name: "个人品牌名称待补充",
-  role: "AI Agent 产品与商业实践者",
-  oneLiner: "把模糊机会拆成可验证系统，把 AI 能力接进真实业务循环。",
-  status: "当前关注：Agent 工作流、AI 原生产品、个人知识系统、商业化验证",
-  email: "yourname@example.com",
-  github: "https://github.com/yourname",
-  resume: "/resume-placeholder.pdf",
+  siteName: "Zachary OS",
+  name: "Zachary",
+  role: "AI-native System Builder",
+  oneLiner: "把 AI 浪潮里的觉醒时刻、项目回响和知识系统，编排成一个还在生长的个人操作系统。",
+  status: "Taste / Echo / Infinite Canvas / Credits",
+  email: "15506629995@163.com",
+  github: "https://github.com/zk980818",
+  wechat: "zkStitch",
+  resume: "#contact",
   socials: [
-    { label: "GitHub", href: "https://github.com/yourname" },
-    { label: "即刻 / X / LinkedIn 待补", href: "#" }
+    { label: "GitHub", href: "https://github.com/zk980818" },
+    { label: "Email", href: "mailto:15506629995@163.com" }
   ],
   assumptions: [
-    "姓名、头像、联系方式、公司经历、真实项目数据尚未提供，当前版本以可替换占位内容呈现。",
-    "网站定位先按 AI Agent + 产品 + 商业复合型个人品牌设计。",
-    "项目页保留完整信息字段，等待真实截图、视频、结果数据和复盘补齐。"
+    "配色、个人贴图、项目截图、Logo 素材后续可直接替换。",
+    "当前版本先用系统感排版、CSS 图形和轻量交互建立完整叙事。"
   ]
 };
 
 export const navigation = [
-  { label: "关于", href: "#about" },
-  { label: "AI 框架", href: "#agent-framework" },
-  { label: "Build", href: "#build-framework" },
-  { label: "项目", href: "#projects" },
-  { label: "经历", href: "#timeline" },
-  { label: "文章", href: "#writing" },
-  { label: "联系", href: "#contact" }
+  { label: "01 品味", href: "#taste" },
+  { label: "02 回响", href: "#echo" },
+  { label: "03 画布", href: "#canvas" },
+  { label: "04 谢幕", href: "#credits" }
 ];
 
-export const aboutBlocks = [
+export const tasteMoments = [
   {
-    title: "职业经历",
-    body: "从业务问题出发，连接用户洞察、产品设计、工程实现与商业结果。真实经历待补充后可替换为公司、岗位和阶段成果。"
+    time: "2023.02",
+    product: "AI Chatbot",
+    paradigm: "Prompt 工程",
+    event: "Midjourney 爆火，AI 绘画浪潮",
+    awakening: "OpenFlow 从 0 到 1。第一次在 AI 产品里做运营，发现“运营 AI 产品”和“用 AI 做运营”是两件事。"
   },
   {
-    title: "AI 实践",
-    body: "持续把 LLM、工具调用、知识库、CLI、自动化任务和产品界面组合成可运行的 Agent 工作流。"
+    time: "2023.下半年",
+    product: "AI Chatbot",
+    paradigm: "Prompt 工程",
+    event: "GPT-4 发布，Agent 概念兴起",
+    awakening: "从“做 AI 产品”转向“被 AI 推荐”，GEO 的问题意识萌芽。"
   },
   {
-    title: "商业判断",
-    body: "关注价值链、获客路径、付费意愿和组织 adoption，不把 AI 当展示效果，而当效率结构。"
+    time: "2024.上半年",
+    product: "Copilot",
+    paradigm: "Prompt → Context",
+    event: "LangChain/LangGraph 生态成熟，Copilot 范式普及",
+    awakening: "第一次跑通 LangGraph 的 HITL 断点，对“人机协同光谱”的顿悟，AdFlow 诞生。"
   },
   {
-    title: "差异化能力",
-    body: "能在一张取景框里同时看见技术边界、用户动机、产品节奏和商业约束。"
+    time: "2024.下半年",
+    product: "AI IDE",
+    paradigm: "Context 工程",
+    event: "AI 搜索成为主流入口，Cursor 等 AI IDE 爆发",
+    awakening: "GEO Score 公式跑通，AIRA 模型成型，从直觉到可度量。"
+  },
+  {
+    time: "2025.上半年",
+    product: "AI IDE → Workflow",
+    paradigm: "Context → Harness",
+    event: "Agent 范式爆发，Skill 生态出现",
+    awakening: "写 AGENTS.md 那套“最狠失败判定”，把个人工作哲学沉淀为可执行的规则系统。"
+  },
+  {
+    time: "2025.下半年",
+    product: "AI Workflow",
+    paradigm: "Harness 工程",
+    event: "多 Agent 协作成为主流，NoCode+Agent 平台化",
+    awakening: "用 NoCode+CatX+CatDesk 搭建 GEO 多 Agent 系统，1 个总控 + 7 个 Sub Agent + 46 个 Skills。"
+  },
+  {
+    time: "2026.上半年",
+    product: "Workflow → Agent",
+    paradigm: "Harness → Loop",
+    event: "Agent 自主闭环成为现实，Loop 工程范式兴起",
+    awakening: "个人知识库 Cron 自动进化 + Skill 自我评估闭环，从“人驱动 AI”到“AI 自驱动 + 人监督”。"
+  },
+  {
+    time: "2026.中",
+    product: "AI Agent",
+    paradigm: "Loop 工程",
+    event: "Agent 范式全面成熟，个人 AI 工作流闭环",
+    awakening: "这个网站本身就是 Agent 闭环的产物。从设计到内容到代码，全链路 AI-native。"
+  },
+  {
+    time: "∞",
+    product: "Unknown",
+    paradigm: "Unknown",
+    event: "未知",
+    awakening: "未来不可预测，但值得期待。唯一确定的是：下一次觉醒，会比上一次更快。"
   }
 ];
 
-export const agentFramework = {
-  pillars: [
-    {
-      name: "Prompt",
-      question: "如何把意图变成可执行指令？",
-      detail: "定义角色、目标、约束、输出格式和评估标准，让模型知道什么叫完成。"
-    },
-    {
-      name: "Context",
-      question: "模型需要知道什么？",
-      detail: "筛选任务资料、历史状态、业务规则和外部知识，减少噪音，提高判断密度。"
-    },
-    {
-      name: "Harness",
-      question: "能力如何被装进系统？",
-      detail: "用工具、权限、文件系统、代码执行、MCP 和沙箱把模型接到真实环境。"
-    },
-    {
-      name: "Loop",
-      question: "结果如何变好？",
-      detail: "通过计划、执行、检查、记忆、反馈和定时任务形成持续迭代。"
-    }
-  ],
-  components: [
-    "LLM",
-    "Planning",
-    "Memory",
-    "Knowledge",
-    "Skills",
-    "Tools",
-    "MCP",
-    "CLI",
-    "Environment",
-    "Permission",
-    "Sandbox",
-    "File System",
-    "Code Execution",
-    "Scheduled Tasks"
-  ]
-};
-
-export const buildFramework = [
-  { title: "取景", items: ["第一性原理", "信息论", "商业与科技结合"], note: "先判断问题真正的变量、约束和价值流。" },
-  { title: "建模", items: ["系统论", "控制论", "Top-down"], note: "把复杂对象拆成结构、反馈回路和优先级。" },
-  { title: "试错", items: ["Bottom-up", "奥卡姆剃刀", "嗅觉"], note: "用最小可验证动作接近真实需求。" },
-  { title: "表达", items: ["品味", "取景框", "叙事"], note: "把系统能力翻译成能被理解和记住的体验。" }
+export const easterEggs = [
+  "第一次发现需求，第二次就该自动完成",
+  "知识是持续复利的产物",
+  "运营 AI 产品和用 AI 做运营是两件事",
+  "LLM 负责书记员工作，人负责提好问题",
+  "提及率 ×40% + 首位率 ×25% + 情感 ×20% + 引用深度 ×15%",
+  "在高风险节点保留人类决策权",
+  "不堆 prompt，把方法沉淀为可复用的 AI 资产",
+  "一个活只能一个技能管，不重叠不空白",
+  "概念 → 原型 → 评估 → 编码 → 定时 → 监控",
+  "用平台现有能力做组合创新，而非重复造轮子"
 ];
 
 export const projects = [
   {
-    slug: "agent-workbench",
-    name: "Agent Workbench",
-    intro: "面向个人与小团队的 Agent 工作流实验台。",
-    background: "AI 工具很多，但真实业务里最缺的是可复用流程、上下文管理和可控执行。",
-    problem: "如何让 Agent 从一次性对话变成可持续执行的生产力系统？",
-    role: "产品策划 / 工作流设计 / 前端实现",
-    solution: "围绕任务目标、上下文、工具、权限和复盘搭建工作台，并预留 MCP 与 CLI 接口。",
-    process: "先设计任务生命周期，再搭建原型，最后用真实写作、研究和代码任务验证。",
-    result: "当前为占位案例，待补充真实转化、使用频次、节省时间等数据。",
-    metric: "待补充：例如任务完成时间 -40%，复用率 +65%。",
-    reflection: "Agent 产品的关键不是把模型放进界面，而是建立清晰的执行边界和反馈循环。",
-    cover: "Agent 工作台封面占位，推荐比例 16:9，WebP 或 AVIF",
-    video: "Agent 操作演示视频占位，推荐时长 20 秒，WebM 或 MP4"
+    slug: "openflow",
+    name: "OpenFlow",
+    intro: "AI 绘画产品从 0 到 1，第一次真正理解 AI 产品运营。",
+    year: "2023",
+    signal: "Midjourney 爆火",
+    response: "做 AI 产品的运营者",
+    role: "联合创始人，主导产品规划与运营",
+    background: "AI 绘画浪潮刚起，用户对生成式视觉产品的理解、使用和付费路径都还在形成。",
+    problem: "如何把一个 AI 绘画产品从 MVP 推到真实用户增长，并让用户持续留下来？",
+    solution: "围绕功能教育、玩法拆解、社群冷启动和内容获客建立运营系统。",
+    process: "小红书、公众号、即刻矩阵运营；39 个社群运营；46 篇产品知识库文章沉淀功能、玩法、迭代与变现路径。",
+    result: "注册用户 10 万+，完成从产品理解到社群运营的完整验证。",
+    metric: "10 万+ 注册用户 / 39 个社群 / 46 篇知识库文章",
+    reflection: "运营 AI 产品和用 AI 做运营是两件事，前者要理解人的不确定性，后者要设计机器的确定性。",
+    cover: "OpenFlow 运营洞察卡：小红书获客、社群留存、MVP 到 PMF",
+    video: "团队后续走向彩蛋：歸藏、忠炜、小灰"
   },
   {
-    slug: "knowledge-os",
-    name: "Personal Knowledge OS",
-    intro: "把阅读、写作、索引和复盘连成个人知识操作系统。",
-    background: "知识管理常停留在收藏，缺少提问、沉淀、调用和再生产。",
-    problem: "如何让知识从资料库进入每天的判断和产出？",
-    role: "方法论设计 / 内容系统搭建 / 自动化实践",
-    solution: "用 inbox、原子笔记、索引、主题地图和生成式卡片建立知识循环。",
-    process: "从个人阅读流开始，逐步抽象为可复用模板与技能。",
-    result: "待补充：沉淀文章数量、检索效率、产出节奏。",
-    metric: "待补充：例如每周稳定输出 3 篇长文或 10 张知识卡。",
-    reflection: "好的知识系统不是更大的仓库，而是更短的思考路径。",
-    cover: "知识系统界面占位，推荐比例 4:3，WebP 或 AVIF",
-    video: "知识流转演示视频占位，推荐时长 10 至 30 秒，WebM 或 MP4"
+    slug: "geo",
+    name: "GEO",
+    intro: "生成式引擎优化全案体系，把被 AI 推荐这件事变成可度量工作流。",
+    year: "2024-2025",
+    signal: "AI 搜索成为主流入口",
+    response: "被 AI 搜索改变的人",
+    role: "方法论设计 / 多 Agent 系统编排 / 打分机制设计",
+    background: "用户开始通过生成式搜索和 AI 对话做决策，品牌需要理解自己如何被 AI 提及、排序、引用和信任。",
+    problem: "如何把 GEO 从直觉型诊断变成可编排、可复用、可度量的 Agent 工作流？",
+    solution: "搭建 GEO 全案服务体系、AIRA 消费者决策模型、GEO Score 公式，以及 NoCode + CatX + CatDesk 三层系统。",
+    process: "1 个总控 Agent + 7 个 Sub Agent + 46 个 Skills，覆盖诊断、策略、内容、发布、验证全流程。",
+    result: "GEO Score 公式跑通：提及率、首位率、情感、引用深度共同构成优化闭环。",
+    metric: "1 总控 / 7 Sub Agent / 46 Skills",
+    reflection: "用平台现有能力做组合创新，而非重复造轮子。",
+    cover: "NoCode 壳 → CatX 核 → CatDesk 手",
+    video: "AIRA：Arousal → Inquiry → Reception → Action"
   },
   {
-    slug: "business-signal",
-    name: "Business Signal Map",
-    intro: "用数据、叙事和行业结构判断机会质量。",
-    background: "AI 项目容易被技术新鲜感牵引，忽略谁付费、为何现在、壁垒在哪。",
-    problem: "如何快速判断一个方向是不是值得投入？",
-    role: "行业研究 / 产品策略 / 可视化表达",
-    solution: "以价值链、瓶颈、捕获点和 adoption friction 建立机会判断图谱。",
-    process: "收集公开资料、访谈线索和竞品路径，形成一页式决策地图。",
-    result: "待补充：服务过的项目、决策命中率、商业结果。",
-    metric: "待补充：例如缩短调研周期 50%。",
-    reflection: "商业嗅觉来自对结构的反复校准，而不是单点灵感。",
-    cover: "商业地图视觉占位，推荐比例 16:9，WebP 或 AVIF",
-    video: "地图生成过程占位，推荐时长 15 秒，WebM 或 MP4"
+    slug: "adflow",
+    name: "AdFlow",
+    intro: "广告全链路 AI Agent 系统，Brief 进来，策略包和交付物出去。",
+    year: "2024",
+    signal: "LangGraph / Copilot 范式普及",
+    response: "用 AI 造工具的工程师",
+    role: "系统架构 / LangGraph 编排 / Web 与 CLI 原型",
+    background: "广告销售和策划团队从 Brief 到方案、排期、PPT、结案报告存在大量重复劳动。",
+    problem: "如何让 AI 自动化不是一次性生成，而是完整穿过策略、审批、素材和交付链路？",
+    solution: "用 Python 3.11、LangGraph、LangChain、ChromaDB、Flask SSE 和 Pydantic v2 搭建多 Agent 状态机。",
+    process: "4 个子 Agent 并行策略生成，HITL 人工审批断点，逐版位素材生成，PPT + Excel + ZIP 资源打包。",
+    result: "约 3000 行核心代码，形成 Web / CLI / 飞书三接口的 Compound AI System。",
+    metric: "4 个策略 Agent / 5 分钟方案包目标 / 3000 行核心代码",
+    reflection: "在高风险节点保留人类决策权，AI 才能进入真实业务。",
+    cover: "LangGraph 状态机架构图",
+    video: "Brief → 策略 → PPT + 排期 → 结案报告"
+  },
+  {
+    slug: "aha-wiki",
+    name: "Aha Wiki",
+    intro: "AI 原生个人知识库，让知识从收藏变成持续复利。",
+    year: "2025-2026",
+    signal: "个人 AI 工作流开始闭环",
+    response: "用 AI 管理知识的思考者",
+    role: "知识架构 / 自动化规则 / Skill 维护",
+    background: "知识管理常停留在收藏和分类，缺少自动索引、温度变化、复盘进化和可调用结构。",
+    problem: "如何让知识库成为开放系统，而不是越来越乱的资料仓库？",
+    solution: "融合 PARA、CODE、LLM Wiki、原子笔记，建立 Markdown + wikilink + frontmatter + Cron 自动进化机制。",
+    process: "每日索引重建、每周知识进化、hot/warm/cold/dead 温度升降、Git 时光机保留演化痕迹。",
+    result: "形成可持续运转的个人知识操作系统，LLM 做书记员，人负责来源、问题和意义。",
+    metric: "49+ 原子笔记 / 三层导航 / 每周 Cron 进化",
+    reflection: "知识是持续复利的产物。停止更新 = 封闭系统 = 熵增。",
+    cover: "四维架构：空间 / 时间 / AI / 粒度",
+    video: "知识温度模型：hot / warm / cold / dead"
+  },
+  {
+    slug: "open-skills",
+    name: "无限进步 Skills",
+    intro: "不堆 prompt，把方法论沉淀为可复用、可维护、可评估的 AI 资产。",
+    year: "2025",
+    signal: "Skill 生态成熟",
+    response: "把 AI 方法论开源的布道者",
+    role: "方法论抽象 / Skill 设计 / 开源维护",
+    background: "很多 AI 使用经验停留在临时 prompt，难以复用、评估和协作。",
+    problem: "如何把隐性经验显性化，把个人方法论系统化，把碎片知识资产化？",
+    solution: "维护 open-skills 与 open-prompts，把方法、流程、评估和审美约束封装成可执行资产。",
+    process: "10 个生产就绪 Skill，116 个中文 AI 提示词，9 类分类，25 个 GEO 营销实战模板。",
+    result: "形成从元方法到具体 Skill 的方法论体系图谱。",
+    metric: "10 Skills / 116 Prompts / 25 GEO 模板",
+    reflection: "一个活只能一个技能管，不重叠不空白。",
+    cover: "方法论体系图谱",
+    video: "MECE Skill 分布矩阵"
   }
 ];
 
-export const timeline = [
+export const canvasNodes = [
+  { label: "系统论", x: 12, y: 28, size: "lg" },
+  { label: "信息熵", x: 30, y: 16, size: "md" },
+  { label: "耗散结构", x: 48, y: 28, size: "lg" },
+  { label: "贝叶斯", x: 66, y: 18, size: "md" },
+  { label: "证伪", x: 82, y: 34, size: "sm" },
+  { label: "降噪", x: 20, y: 62, size: "md" },
+  { label: "压强", x: 39, y: 74, size: "sm" },
+  { label: "能动", x: 56, y: 58, size: "md" },
+  { label: "闭环", x: 73, y: 70, size: "lg" },
+  { label: "鸿沟", x: 88, y: 56, size: "sm" }
+];
+
+export const worldviewLayers = [
   {
-    period: "现在",
-    title: "AI Agent 与产品实践",
-    body: "围绕 Agent、工具调用、知识系统和个人生产力持续构建。真实公司/角色待补。"
+    name: "本体论",
+    title: "世界是什么样的",
+    body: "系统论、熵、控制论、耗散结构和演化，解释知识为什么必须在连接、输入和反馈中保持低熵。"
   },
   {
-    period: "上一阶段",
-    title: "产品与商业项目",
-    body: "负责从问题定义、原型验证到落地交付的完整链路。成果数据待补。"
+    name: "认识论",
+    title: "怎么认识世界",
+    body: "建构主义、贝叶斯、证伪和奥卡姆剃刀，解释知识不是录入的，而是和现实碰撞后长出来的。"
   },
   {
-    period: "更早",
-    title: "学习与跨域积累",
-    body: "阅读、写作、技术实验、游戏和健身共同形成长期输入系统。"
+    name: "方法论",
+    title: "怎么行动",
+    body: "降噪、压强、能动、闭环、鸿沟，最终落成一套从 spec 到 eval 的 AI-native 行动系统。"
   }
+];
+
+export const canvasPrinciples = [
+  {
+    name: "降噪",
+    root: "信息论 / 熵",
+    map: "知识温度模型区分 hot / warm / cold / dead，做信号与噪声的分离。"
+  },
+  {
+    name: "压强",
+    root: "能量守恒",
+    map: "精力有限时聚焦 hot 节点，注意力不均匀分配。"
+  },
+  {
+    name: "能动",
+    root: "耗散结构 + 建构",
+    map: "不输出就是封闭系统。Cron 索引重建和知识进化让系统持续流动。"
+  },
+  {
+    name: "闭环",
+    root: "控制论 + 贝叶斯",
+    map: "每周知识进化等于行动、反馈、迭代，没有反馈就是开环。"
+  },
+  {
+    name: "鸿沟",
+    root: "达克效应 / 跨越鸿沟",
+    map: "Gartner、达克效应、跨越鸿沟同构：最悲观的时刻往往最接近真实价值。"
+  }
+];
+
+export const methodChain = [
+  "Vibe Coding",
+  "SDD",
+  "Harness Engineering",
+  "EDD",
+  "Spec",
+  "Eval"
+];
+
+export const credits = [
+  { group: "模型", tools: ["LongCat", "GPT-5.5", "Opus 4.8", "Gemini 3.5"] },
+  { group: "Agent", tools: ["CatDesk", "Codex", "Claude Code", "Hermes"] },
+  { group: "设计", tools: ["Lovart", "Mobbin", "Pinterest"] },
+  { group: "动画", tools: ["Libutv", "Remotion", "GSAP"] },
+  { group: "笔记", tools: ["飞书文档", "Notion", "Obsidian"] },
+  { group: "代码与部署", tools: ["Cursor", "Git", "Vercel", "Cloudflare Pages"] },
+  { group: "开源生态", tools: ["LangGraph", "pgvector", "Apache-2.0"] }
 ];
 
 export const writings = [
   {
-    slug: "agent-is-loop",
-    title: "Agent 不是机器人，是一套可恢复的循环",
-    tag: "Agent 实践",
-    excerpt: "从 Prompt、Context、Harness、Loop 四个层次理解 Agent 产品。"
+    slug: "ai-awakening-moments",
+    title: "AI 觉醒时刻不是时间线，是个人与技术的咬合点",
+    tag: "Taste",
+    excerpt: "从 Prompt、Context、Harness 到 Loop，看一次次工程范式跃迁如何改变个人工作方式。"
   },
   {
-    slug: "taste-as-product-signal",
-    title: "品味是一种产品信号",
-    tag: "产品方法论",
-    excerpt: "审美不是装饰，它决定一个产品如何组织注意力和信任。"
+    slug: "geo-agent-system",
+    title: "GEO 不只是被搜索到，而是被 AI 信任",
+    tag: "Echo",
+    excerpt: "AIRA、GEO Score 与多 Agent 系统如何把新入口变成可执行工作流。"
   },
   {
-    slug: "build-before-brand",
-    title: "先把东西做出来，再谈个人品牌",
-    tag: "阶段总结",
-    excerpt: "个人网站应该让项目、判断和复盘自己说话。"
+    slug: "knowledge-as-dissipative-structure",
+    title: "知识库是耗散结构，不输出就会熵增",
+    tag: "Canvas",
+    excerpt: "从知识温度模型到 Cron 自动进化，理解个人知识系统为什么必须活着。"
   }
 ];
 
-export const lifeItems = ["摄影", "阅读", "健身", "写作", "游戏", "城市漫游"];
+export const aboutBlocks: Array<{ title: string; body: string }> = [];
+export const agentFramework: {
+  pillars: Array<{ name: string; question: string; detail: string }>;
+  components: string[];
+} = { pillars: [], components: [] };
+export const buildFramework: Array<{ title: string; items: string[]; note: string }> = [];
+export const timeline: Array<{ period: string; title: string; body: string }> = [];
+export const lifeItems: string[] = [];

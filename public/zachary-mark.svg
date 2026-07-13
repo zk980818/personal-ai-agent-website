@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
+  <title id="title">Zachary personal mark</title>
+  <desc id="desc">A letter Z inside an open viewfinder frame with a coordinate point.</desc>
+  <rect width="96" height="96" rx="18" fill="#FFD93D"/>
+  <path d="M20 30V20H36M60 20H76V36M76 60V76H60M36 76H20V60" fill="none" stroke="#182234" stroke-width="6" stroke-linecap="square"/>
+  <path d="M32 34H64L32 62H64" fill="none" stroke="#2B7FD8" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter"/>
+  <circle cx="71" cy="25" r="5" fill="#E6503C"/>
+</svg>
